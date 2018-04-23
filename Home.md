@@ -13,6 +13,8 @@ Chromatics is a tool to make your life easier as a FFXIV player by providing key
 
 You can find more info on the individual pages. At this time, the Chromatics Wiki is under development. Information is being compiled and will be released as it becomes ready. While the correct information is being compiled, we have included a visual guide of what Chromatics can do below.
 
+### Visual guide
+
 ![Keymap](https://chromaticsffxiv.com/img/keymap_v1.png)
 
 [Full Size](https://chromaticsffxiv.com/img/keymap_v1.png)
