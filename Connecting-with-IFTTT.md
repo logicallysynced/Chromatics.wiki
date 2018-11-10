@@ -11,4 +11,6 @@
 
 5. In the **Event Name**, enter the IFTTT Event Name of the corresponding FFXIV function from the table in Chromatics.
 
+![](https://chromaticsffxiv.com/img/ifttt_step3.jpg)
+
 6. Finish creating your IFTTT applet.
