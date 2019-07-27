@@ -1,5 +1,7 @@
 # Welcome to the Chromatics Wiki
 
+[New Documentation can be found here!](https://docs.chromaticsffxiv.com/chromatics)
+
 ## What is Chromatics?
 
 Chromatics is a tool to make your life easier as a FFXIV player by providing key information right at your fingertips. We provide:
